@@ -7,6 +7,8 @@ A Chrome extension that makes any video fill your browser window without going i
 - Fill the browser viewport with any video on the page
 - Video maintains aspect ratio (letterboxed if needed)
 - Automatically resizes when you resize the browser window
+- Press **Alt+Shift+F** to toggle fill on and off. To use your own keys, click **Change shortcut** in the popup (or go to `chrome://extensions/shortcuts`)
+- Right-click anywhere on a page and choose **Fill Window with Video**. Right-click a specific video to fill that one; otherwise it picks the playing video, like the popup button (on YouTube, right-click twice to get the browser menu)
 - Press **Escape** to exit, or use the Reset button
 - Works on most sites (YouTube, Vimeo, etc.)
 
@@ -24,6 +26,8 @@ A Chrome extension that makes any video fill your browser window without going i
 2. Click the extension icon in your toolbar
 3. Click **"Fill Window with Video"**
 4. Press **Escape** or click **"Reset Video"** to restore
+
+Or skip the popup: press **Alt+Shift+F** to toggle fill on the current tab, or right-click a video and choose **Fill Window with Video**.
 
 ## Why?
 
